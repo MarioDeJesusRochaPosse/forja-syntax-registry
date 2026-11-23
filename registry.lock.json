@@ -16,8 +16,8 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/rust-windows-x86_64.dll",
-          "sha256": "9a9db79185c05fc1f79afd3922ebcb304b90c92b92f33150fe6437dff1922e57",
-          "sizeBytes": 1229312
+          "sha256": "7d157ca5802ffa3157436f59a0e170ad8354762e783897a5acf428caffb39a2f",
+          "sizeBytes": 1229824
         }
       },
       "queriesSha256": "0f0343107f14a7690157f51090a979eb8f8bfe4eada7c61763ddb4c54b1311d1"
@@ -36,8 +36,8 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/json-windows-x86_64.dll",
-          "sha256": "55bb655f9e30e08f1a61e2d7f2f3263cf2fb48655dc8d65eda42556f4f4d0932",
-          "sizeBytes": 110592
+          "sha256": "2214cfda54e4199ff1a9f439efc945ae31d39d5683394430a2ae9a257d3a5538",
+          "sizeBytes": 111104
         }
       },
       "queriesSha256": "0511524465b56aed122580792254e68b6abbbfde7119f1d02b135acbe278233f"
@@ -56,7 +56,7 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/javascript-windows-x86_64.dll",
-          "sha256": "8107b05377abe77ac6a5f52170bf86b4f824d06ff06830f157a60d3b8f0f91d3",
+          "sha256": "440a5d1cb2ce943dfe0e40fb9ab1e4e200ad5cd040fc16947de93ac9ff449c5f",
           "sizeBytes": 518144
         }
       },
@@ -76,7 +76,7 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/typescript-windows-x86_64.dll",
-          "sha256": "a78f8383d13d1eb515b4fcdaca746feee10a5e94564fc7046751b6feda2b9765",
+          "sha256": "2329747f48640b3f7997a6676e9d00c17400b4d8f76b243f208c84d23119ac49",
           "sizeBytes": 1518592
         }
       },
@@ -96,7 +96,7 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/python-windows-x86_64.dll",
-          "sha256": "b9834358d0590505b93986f68dded78ce5fe273aa9bb68570155e03a8b4a08c1",
+          "sha256": "4a4f102c6a9731f573e9be392863be4b70158ee9e55c1ca2f6fa4b2044b30746",
           "sizeBytes": 563712
         }
       },
@@ -116,8 +116,8 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/go-windows-x86_64.dll",
-          "sha256": "e482203bcb7266f231241b59420810dda167213d1d32c84f8a243fd30b056cf1",
-          "sizeBytes": 325632
+          "sha256": "974840dd323cd3e911857c27585626229e00ba541df3f2844bbb22ef803bb3a7",
+          "sizeBytes": 326144
         }
       },
       "queriesSha256": "81182c986547eba7fa6316e82dfd621fb13b8fc89efac85432aee51a48ed0896"
@@ -136,8 +136,8 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/c-windows-x86_64.dll",
-          "sha256": "fe0795692ffe28cbd1bdcf8d9f97c496da5d4c2de4f2b8eba1e16f6b24e5b90d",
-          "sizeBytes": 722944
+          "sha256": "9a94e0fe8510d8a15c06695ffaca7dd506f7e8a5c8bd9934575f2fbecaf10ed4",
+          "sizeBytes": 722432
         }
       },
       "queriesSha256": "3378d854dda695b2b282b9468247524ed4271ef74af691033d2e36883379409c"
@@ -150,13 +150,13 @@
         "linux-x86_64": {
           "target": "linux-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/cpp-linux-x86_64.so",
-          "sha256": "fd8e309b78f52a44d97ea20909fc7aba634bc63b2670979c3904921799d8c351",
+          "sha256": "42b27e644ff2ebaac40146f5ab8f17714be80ced6a8a75bce3d176168b210d4f",
           "sizeBytes": 5604800
         },
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/cpp-windows-x86_64.dll",
-          "sha256": "0f12a866f5930d953bb8a1154bd3907f5a2d403d3fc76376a9885d1fc8b0e56d",
+          "sha256": "1b825911b35fe0c3561656121872b92540859b5aa21748a1909fe0a8b01ff678",
           "sizeBytes": 5719040
         }
       },
@@ -176,7 +176,7 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/java-windows-x86_64.dll",
-          "sha256": "09ecef756d2ff7305ca6c124c4f4eb7386cb39352849dccdb87e8b7cac58dfd7",
+          "sha256": "2fe13128e715ed9844b6a28eba111497081ad7d20a7dcbea562a306c5bf8468c",
           "sizeBytes": 521728
         }
       },
@@ -190,14 +190,14 @@
         "linux-x86_64": {
           "target": "linux-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/bash-linux-x86_64.so",
-          "sha256": "4a9253e59893939dd1731227e362f19d43fd0fd1256b196b7df3e5ba8533dbf7",
+          "sha256": "92d5e28f60c3a310867107dc47778b3999c6eb1bf36b02c7bbaea1a7fede29f5",
           "sizeBytes": 1364320
         },
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/bash-windows-x86_64.dll",
-          "sha256": "72acce982852efd82980ea3690f6fa4ca6b7b5872c2291cf4e6d1e148a22c437",
-          "sizeBytes": 1485312
+          "sha256": "e61bcf3e6a3ce40ce2cbaab9547028347b95ce9160ae60f327b2fa8f95e7ad94",
+          "sizeBytes": 1485824
         }
       },
       "queriesSha256": "b74220d954f485b7626d2b2b61f37b522e12eb1830803e388e57dd797dc99f11"
@@ -210,14 +210,14 @@
         "linux-x86_64": {
           "target": "linux-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/ruby-linux-x86_64.so",
-          "sha256": "8889db47e727b44568ec1b82497b7221115ad50b585ef25a53e1921aaf398416",
+          "sha256": "637001b800927092147e78d5e1819905719d2d94d11d5239b8b44caf609d22dd",
           "sizeBytes": 2120768
         },
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/ruby-windows-x86_64.dll",
-          "sha256": "d1484d6407537db672b9eb43e30a65638540b8aadd0b012cdde8015c88e7fe1f",
-          "sizeBytes": 2245632
+          "sha256": "82d1d56f9027d58e0f0e724782755f85b73876b6c2dd180738522c920673cf26",
+          "sizeBytes": 2245120
         }
       },
       "queriesSha256": "0858de9feece6dcd3408a541f995a34918d587ac2c552096026b0e47e2b332e6"
@@ -230,13 +230,13 @@
         "linux-x86_64": {
           "target": "linux-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/php-linux-x86_64.so",
-          "sha256": "12e0f000fd570951719429710327ab0ad4a514bb042761757597315ce82996e0",
+          "sha256": "ecbfd3eaa7e2cd1f885daf1e0fd013e39172bdfce5fb4654952dc9eff8d61cef",
           "sizeBytes": 1112744
         },
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/php-windows-x86_64.dll",
-          "sha256": "870567476479e5c901b08c9aa52fa0b9174204a5c6a63876ec3258c79142a644",
+          "sha256": "47de97e82da93b174fb7da81cdc231cfdf3b98a743edd77010a86c96be1752e5",
           "sizeBytes": 1233920
         }
       },
@@ -250,14 +250,14 @@
         "linux-x86_64": {
           "target": "linux-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/csharp-linux-x86_64.so",
-          "sha256": "a7d6b5c71f2b1ec9ea0699b8f588c6d5bcd35216d135b56ed061b44c94fd4fc8",
+          "sha256": "3eb920d09c3d66fcdec69d11a06cc343025db35c27ed384cdec597ed80412b8a",
           "sizeBytes": 5863448
         },
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/csharp-windows-x86_64.dll",
-          "sha256": "208a1e7f4dd8d89f11b0a6ac110d3a143c699e9dccdc36608c548f809724ab42",
-          "sizeBytes": 5987328
+          "sha256": "2e45bd612e0c3e82667f7b6ccb211a5dd59bdadcb93a3d7e5d35bf3c8bacfdba",
+          "sizeBytes": 5986816
         }
       },
       "queriesSha256": "499e0859dd43d76e33f76c27ab1b45cf7ddebe4fd4274bd00300025eaf403bf5"
@@ -276,8 +276,8 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/toml-windows-x86_64.dll",
-          "sha256": "9ad64f0cc002c0b2f1cdfbd2baba0bb36aba3ad5cf87ef517111371468a009e0",
-          "sizeBytes": 128000
+          "sha256": "7c277933a2ea3d8cc11f3aa6f0e312d5b6c74ab88a9dadcbc43e9b09d81c8b84",
+          "sizeBytes": 128512
         }
       },
       "queriesSha256": "788d7f2a11ececbc4daa52d7ff3571d910f03dffe857bf3d258d4bc4dc65ab2f"
@@ -290,14 +290,14 @@
         "linux-x86_64": {
           "target": "linux-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/yaml-linux-x86_64.so",
-          "sha256": "e49e06cca3ca0eacdffd19df74701ef7490e76ecb1547337f12a566dbc2d3055",
+          "sha256": "a4d7d70b857f8b0cb38d8bc8c3e29e4cae3f0dc492d99fcf16ebaa82907f6ca5",
           "sizeBytes": 218456
         },
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/yaml-windows-x86_64.dll",
-          "sha256": "bf45146f715200301db687f3bd2b5d6bf183e7734a18f13aa506919d5370a494",
-          "sizeBytes": 341504
+          "sha256": "13062dc741b36a8fbb1f8ca353c882f0f5dbe63a8c43fee26048cf2a0cfd5bfc",
+          "sizeBytes": 342016
         }
       },
       "queriesSha256": "2fbfbbd5ca0928d0a7e09e59f8f2964b14a328a7ee0ce799270d9013dcce49a0"
@@ -316,7 +316,7 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/lua-windows-x86_64.dll",
-          "sha256": "0c9c48aeecc9f4d3c74fa3903940ca2b270af7a4cb16ef405a610bae9b294402",
+          "sha256": "8167bdab6d91a0f70fa29ddb20567c88886224d4aab3fd7792b11f1df472985c",
           "sizeBytes": 160256
         }
       },
@@ -330,14 +330,14 @@
         "linux-x86_64": {
           "target": "linux-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/markdown-linux-x86_64.so",
-          "sha256": "534c8534411d93e1f5b0fa7f046e90cf31133238b83791affafb02b0407afc37",
+          "sha256": "949fd90decbad619656b0b65e2ddc328666ac3e7aa558afdb9ccfa979d8e5661",
           "sizeBytes": 397256
         },
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/markdown-windows-x86_64.dll",
-          "sha256": "215c346b13e65205dc0b2d301fcf45959dfc340258b7d0d0f09ac64d948e6159",
-          "sizeBytes": 527360
+          "sha256": "f0fa0b978cddf89eee26b335af0a8b55efd9a6bc10d06dcdc4991e6fe22ea59e",
+          "sizeBytes": 527872
         }
       },
       "queriesSha256": "2eb06e766ccd672d49599d14f398f07f4f5f7f2208262993d3cd9207c1078e2f"
@@ -356,7 +356,7 @@
         "windows-x86_64": {
           "target": "windows-x86_64",
           "url": "https://github.com/MarioDeJesusRochaPosse/forja-syntax-registry/releases/download/grammars/qml-windows-x86_64.dll",
-          "sha256": "a46f086079d29ef282f2109ae87baa492756eda33e0fd8606f58a35d334797d6",
+          "sha256": "dc0e8bae94ea8503e692349bf146cd66c96ecdb377dcee885507ab24f62c0657",
           "sizeBytes": 1744896
         }
       },
